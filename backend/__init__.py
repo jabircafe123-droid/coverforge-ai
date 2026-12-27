@@ -1,1 +1,0 @@
-"""CoverForge AI backend package."""
